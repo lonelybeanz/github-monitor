@@ -1,11 +1,11 @@
 {
-  "MystenLabs/sui": "mainnet-v1.85.3",
+  "MystenLabs/sui": "testnet-v1.86.0",
   "anza-xyz/agave": "v4.4.2",
   "base/base": "v1.5.6",
   "base/node": "v1.2.0",
   "bnb-chain/bsc": "v1.8.2-hotfix",
-  "category-labs/monad": "v0.16.6",
-  "category-labs/monad-bft": "v0.16.7",
+  "category-labs/monad": "v0.17.0",
+  "category-labs/monad-bft": "v0.17.0",
   "ethereum/go-ethereum": "v1.17.11",
   "sigp/lighthouse": "v8.3.3"
 }
