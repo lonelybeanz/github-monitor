@@ -3,7 +3,7 @@
   "anza-xyz/agave": "v4.5.0",
   "base/base": "v1.7.0",
   "base/node": "v1.2.0",
-  "bnb-chain/bsc": "v1.8.2-hotfix",
+  "bnb-chain/bsc": "v1.8.3",
   "category-labs/monad": "v0.17.0",
   "category-labs/monad-bft": "v0.17.1",
   "ethereum/go-ethereum": "v1.17.11",
